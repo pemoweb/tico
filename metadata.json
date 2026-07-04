@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Charlas y Asistentes",
+  "description": "Aplicación web de gestión de charlas y registro de asistentes (CRUD, búsqueda en vivo y exportador de paquete PHP + PDO + Tabler.io 100% offline).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
